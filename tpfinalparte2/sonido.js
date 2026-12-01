@@ -10,7 +10,7 @@ class Sonido {
       this.audio.loop();
       this.reproduciendo = true;
     }
-  }S
+  }
 
   detener() {
     if (this.audio && this.audio.isPlaying()) {
